@@ -26,7 +26,7 @@ services:
             - laravel
 
     # db mysql
-    db:
+    mysql:
         image: mysql:8.0
         platform: linux/x86_64
         restart: unless-stopped
